@@ -5,21 +5,21 @@
 class Cmc < Formula
   desc "CoinMarketCap CLI - cryptocurrency data at your fingertips"
   homepage "https://github.com/openCMC/CoinMarketCap-CLI"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.2.0/cmc_0.2.0_darwin_amd64.tar.gz"
-      sha256 "9deca03946e81ae23e4bdbbbf4886fd449f77bcd2f04a5c48f381cf7c2b12533"
+      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.3.0/cmc_0.3.0_darwin_amd64.tar.gz"
+      sha256 "9f00554b4d3f8d665dc8b320da71e066aa6d8d1e9dec2c84ccff7ae0d1eea5b4"
 
       define_method(:install) do
         bin.install "cmc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.2.0/cmc_0.2.0_darwin_arm64.tar.gz"
-      sha256 "12460af78352d5658f5af410e20bf12422476295248aa0c5608746c164d57acf"
+      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.3.0/cmc_0.3.0_darwin_arm64.tar.gz"
+      sha256 "ef1e6a0fa6f2216622c06098a6688dbc67ce7e394a962deec3ab6ae6f85cc990"
 
       define_method(:install) do
         bin.install "cmc"
@@ -29,15 +29,15 @@ class Cmc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.2.0/cmc_0.2.0_linux_amd64.tar.gz"
-      sha256 "31d9d141c0d7dd0f5efe1681e628659c748aabf022ff98ad60f3b64a26e23118"
+      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.3.0/cmc_0.3.0_linux_amd64.tar.gz"
+      sha256 "3dcfd74748782fd7a651b3559e9c190e776a2b21627e4dba284a8f595d060bf7"
       define_method(:install) do
         bin.install "cmc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.2.0/cmc_0.2.0_linux_arm64.tar.gz"
-      sha256 "8c9b9f815a3ad3b1f56d445d785e6c05137978a893639424e81a7fc91d59c7b6"
+      url "https://github.com/OpenCMC/CoinMarketCap-CLI/releases/download/v0.3.0/cmc_0.3.0_linux_arm64.tar.gz"
+      sha256 "48954ed678877eed12fcdc1de9f2438a721820675ee7957914a8850e19d153f3"
       define_method(:install) do
         bin.install "cmc"
       end
